@@ -1,0 +1,1475 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<meta name="description" content="Portofolio NARAWORKS by Nara M. — fokus website & aplikasi usaha: landing page, katalog online, dashboard, aplikasi kasir/stok/keuangan/servis, plus admin & data, konten & desain, dan template digital. Lihat contoh proyek, harga awal, dan diskusikan kebutuhan Anda." />
+<meta property="og:title" content="Portofolio NARAWORKS by Nara M. — Jasa Digital" />
+<meta property="og:description" content="Website, aplikasi sederhana, admin & data, konten & desain, dan template digital yang rapi dan mengikuti cara Anda bekerja." />
+<meta property="og:type" content="website" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c3b31'/%3E%3Cpath d='M18 46V18l28 28V18' stroke='%23fbf3e2' stroke-width='7' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+<title>Portofolio NARAWORKS by Nara M. — Jasa Digital</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --paper:#fbf3e2; --paper-2:#fff9ec; --card:#fffdf7;
+  --ink:#12312a; --pine:#0c3b31; --pine-2:#0a2f27;
+  --teal:#0e7c61; --teal-soft:#dcefe6;
+  --orange:#e85d10; --orange-dark:#c94e0a; --orange-soft:#fde8d7;
+  --wa:#1da851; --wa-dark:#178a42;
+  --muted:#55665d; --line:#e4d6ba; --line-2:#d8c9a6;
+  --radius:18px;
+  --shadow:0 18px 40px -18px rgba(18,49,42,.28);
+  --shadow-sm:0 8px 22px -12px rgba(18,49,42,.25);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--paper); color:var(--ink);
+  font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  font-size:16.5px; line-height:1.65;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  -webkit-font-smoothing:antialiased;
+}
+::selection{background:var(--orange-soft)}
+a{color:var(--teal)}
+:focus-visible{outline:3px solid var(--orange); outline-offset:2px; border-radius:6px}
+.wrap{max-width:1160px; margin:0 auto; padding:0 22px}
+h1,h2,h3{line-height:1.14; letter-spacing:-.028em; margin:0; font-weight:800}
+h2{font-size:clamp(1.75rem,4.4vw,2.55rem)}
+h3{font-size:1.14rem; letter-spacing:-.015em}
+p{margin:0}
+section{scroll-margin-top:96px}
+.sec{padding:76px 0}
+.sec-head{max-width:720px; margin-bottom:38px}
+.sec-head p{color:var(--muted); margin-top:12px; font-size:1.02rem}
+.eyebrow{
+  display:inline-flex; align-items:center; gap:9px;
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  font-size:.72rem; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--orange-dark);
+  margin-bottom:14px;
+}
+.eyebrow::before{content:""; width:26px; height:2px; background:var(--orange); border-radius:2px}
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:9px;
+  min-height:48px; padding:12px 24px; border-radius:999px;
+  font:inherit; font-weight:700; font-size:.97rem; text-decoration:none;
+  border:1.5px solid transparent; cursor:pointer; transition:background .18s,border-color .18s,transform .18s;
+}
+.btn:active{transform:translateY(1px)}
+.btn-orange{background:var(--orange); color:#fff}
+.btn-orange:hover{background:var(--orange-dark)}
+.btn-outline{background:transparent; color:var(--ink); border-color:var(--ink)}
+.btn-outline:hover{background:var(--ink); color:var(--paper-2)}
+.btn-wa{background:var(--wa); color:#fff}
+.btn-wa:hover{background:var(--wa-dark)}
+.btn-pine{background:var(--pine); color:var(--paper-2)}
+.btn-pine:hover{background:var(--pine-2)}
+.btn svg{flex:none}
+
+/* ---------- Header ---------- */
+header{
+  position:sticky; top:0; z-index:60;
+  background:rgba(251,243,226,.92); backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-in{display:flex; align-items:center; gap:18px; min-height:68px}
+.brand{display:flex; align-items:center; gap:11px; text-decoration:none; color:var(--ink); margin-right:auto; padding:6px 0}
+.brand-mark{
+  width:40px; height:40px; border-radius:11px; background:var(--pine);
+  display:grid; place-items:center; color:var(--paper-2); font-weight:800; font-size:1.15rem; flex:none;
+}
+.brand-text{line-height:1.15}
+.brand-text strong{display:block; font-size:1.02rem; letter-spacing:.045em}
+.brand-text span{font-size:.66rem; font-weight:700; letter-spacing:.17em; text-transform:uppercase; color:var(--teal)}
+nav.main{display:flex; gap:4px}
+nav.main a{
+  color:var(--ink); text-decoration:none; font-weight:600; font-size:.93rem;
+  padding:10px 12px; border-radius:10px; min-height:42px; display:inline-flex; align-items:center;
+}
+nav.main a:hover{background:var(--orange-soft)}
+.header-cta{min-height:44px; padding:9px 18px; font-size:.92rem}
+.menu-btn{
+  display:none; width:44px; height:44px; border:1.5px solid var(--line-2); border-radius:12px;
+  background:var(--card); cursor:pointer; place-items:center; color:var(--ink);
+}
+
+/* ---------- Hero ---------- */
+.hero{padding:64px 0 70px; overflow:hidden; position:relative}
+.hero::before{
+  content:""; position:absolute; inset:0; pointer-events:none;
+  background:
+    radial-gradient(560px 380px at 88% 8%, rgba(14,124,97,.14), transparent 65%),
+    radial-gradient(480px 340px at -6% 92%, rgba(232,93,16,.10), transparent 65%);
+}
+.hero-grid{position:relative; display:grid; grid-template-columns:1.04fr .96fr; gap:52px; align-items:center}
+.hero-badge{
+  display:inline-flex; align-items:center; gap:8px; background:var(--orange-soft); color:var(--orange-dark);
+  font-weight:700; font-size:.83rem; padding:7px 14px; border-radius:999px; margin-bottom:22px;
+}
+.hero-badge i{width:8px; height:8px; border-radius:50%; background:var(--orange); flex:none}
+.hero h1{font-size:clamp(2.25rem,5.6vw,3.65rem)}
+.hero h1 .hl{color:var(--teal); box-shadow:inset 0 -.32em 0 var(--orange-soft)}
+.hero-sub{color:var(--muted); font-size:1.08rem; margin:20px 0 28px; max-width:34rem}
+.hero-cta{display:flex; flex-wrap:wrap; gap:12px}
+.hero-points{list-style:none; display:flex; flex-wrap:wrap; gap:8px 26px; padding:0; margin:28px 0 0; font-size:.92rem; font-weight:600}
+.hero-points li{display:flex; gap:8px; align-items:center}
+.hero-points svg{color:var(--teal); flex:none}
+.hero-who{margin-top:26px; padding-top:20px; border-top:1px solid var(--line); font-size:.92rem; color:var(--muted)}
+.hero-who strong{color:var(--ink)}
+
+/* hero mockup composition */
+.stage{position:relative; min-height:470px}
+.browser{
+  position:absolute; top:26px; right:0; width:min(470px,94%);
+  background:var(--card); border:1.5px solid var(--line-2); border-radius:16px; box-shadow:var(--shadow);
+  overflow:hidden;
+}
+.browser-bar{display:flex; align-items:center; gap:6px; padding:11px 14px; border-bottom:1px solid var(--line); background:var(--paper-2)}
+.browser-bar i{width:10px; height:10px; border-radius:50%; background:var(--line-2)}
+.browser-bar i:first-child{background:#e8a17c}
+.browser-url{
+  margin-left:8px; flex:1; background:#fff; border:1px solid var(--line); border-radius:8px;
+  font-family:ui-monospace,Menlo,Consolas,monospace; font-size:.7rem; color:var(--muted); padding:4px 10px;
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+}
+.dash{display:grid; grid-template-columns:104px 1fr; min-height:288px}
+.dash-side{background:var(--pine); color:#cfe6da; padding:16px 13px; font-size:.72rem; font-weight:600}
+.dash-side .logo{color:#fff; font-weight:800; letter-spacing:0; font-size:.6rem; margin-bottom:16px; white-space:nowrap}
+.dash-side ul{list-style:none; margin:0; padding:0; display:grid; gap:5px}
+.dash-side li{padding:6px 9px; border-radius:8px}
+.dash-side li.on{background:rgba(255,255,255,.14); color:#fff}
+.dash-main{padding:16px 16px 14px}
+.dash-main .hello{font-weight:800; font-size:.92rem; letter-spacing:-.01em}
+.dash-main .hello span{display:block; font-weight:500; color:var(--muted); font-size:.72rem; margin-top:2px}
+.stat-row{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:14px 0}
+.stat{border:1px solid var(--line); border-radius:12px; padding:10px 12px; background:#fff}
+.stat small{display:block; color:var(--muted); font-size:.66rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase}
+.stat b{font-size:1.02rem; letter-spacing:-.02em}
+.stat.hot{background:var(--teal); border-color:var(--teal); color:#fff}
+.stat.hot small{color:#bfe3d4}
+.chart{border:1px solid var(--line); border-radius:12px; background:#fff; padding:12px 12px 8px}
+.chart small{color:var(--muted); font-size:.66rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase}
+.phone{
+  position:absolute; left:0; bottom:0; width:196px;
+  background:#fff; border:2px solid var(--pine); border-radius:26px; box-shadow:var(--shadow);
+  padding:14px 14px 16px;
+}
+.phone::before{content:""; display:block; width:52px; height:5px; border-radius:3px; background:var(--line-2); margin:0 auto 12px}
+.phone .p-title{font-weight:800; font-size:.86rem; display:flex; justify-content:space-between; align-items:center}
+.pill{font-size:.6rem; font-weight:800; letter-spacing:.07em; background:var(--teal-soft); color:var(--pine); padding:3px 8px; border-radius:999px}
+.phone .p-total{background:var(--teal); color:#fff; border-radius:14px; padding:11px 13px; margin:11px 0}
+.phone .p-total small{display:block; font-size:.64rem; color:#bfe3d4; font-weight:600}
+.phone .p-total b{font-size:1.14rem; letter-spacing:-.02em}
+.p-menu{display:grid; grid-template-columns:repeat(4,1fr); gap:7px; text-align:center; font-size:.6rem; font-weight:700; color:var(--muted)}
+.p-menu i{display:grid; place-items:center; height:36px; border-radius:11px; background:var(--paper); font-style:normal; margin-bottom:4px; color:var(--teal)}
+.p-alert{margin-top:12px; background:var(--orange-soft); border-radius:12px; padding:9px 11px; font-size:.68rem; line-height:1.45}
+.p-alert b{color:var(--orange-dark)}
+.chip-float{
+  position:absolute; background:#fff; border:1px solid var(--line); border-radius:13px; box-shadow:var(--shadow-sm);
+  padding:10px 14px; font-size:.76rem; line-height:1.4; max-width:190px;
+}
+.chip-float b{display:block; font-size:.8rem}
+.chip-a{top:-16px; left:14px; z-index:3}
+.chip-b{right:2px; bottom:56px}
+.chip-b b{color:var(--orange-dark)}
+
+/* ---------- Strip ---------- */
+.strip{background:var(--pine); color:var(--paper-2); padding:26px 0}
+.strip-in{display:flex; flex-wrap:wrap; align-items:center; gap:12px 14px}
+.strip-label{font-family:ui-monospace,Menlo,Consolas,monospace; font-size:.7rem; letter-spacing:.16em; text-transform:uppercase; color:#9fc9b8; margin-right:6px}
+.strip button{
+  font:inherit; font-size:.9rem; font-weight:600; color:var(--paper-2); cursor:pointer;
+  background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.24);
+  padding:9px 16px; min-height:42px; border-radius:999px; transition:background .18s,border-color .18s;
+}
+.strip button:hover{background:rgba(255,255,255,.16); border-color:rgba(255,255,255,.5)}
+
+/* ---------- Services tabs ---------- */
+.svc-layout{display:grid; grid-template-columns:340px 1fr; gap:34px; align-items:start}
+.svc-tabs{display:grid; gap:10px}
+.svc-tab{
+  text-align:left; font:inherit; cursor:pointer; width:100%;
+  background:transparent; border:1.5px solid var(--line); border-radius:var(--radius);
+  padding:17px 19px; color:var(--ink); transition:border-color .18s,background .18s;
+  display:flex; gap:14px; align-items:flex-start; min-height:44px;
+}
+.svc-tab .num{font-family:ui-monospace,Menlo,Consolas,monospace; font-size:.78rem; font-weight:700; color:var(--orange-dark); padding-top:3px}
+.svc-tab strong{display:block; font-size:1.02rem; letter-spacing:-.01em}
+.svc-tab span{font-size:.86rem; color:var(--muted); line-height:1.5; display:block; margin-top:2px}
+.svc-tab:hover{border-color:var(--line-2); background:var(--paper-2)}
+.svc-tab[aria-selected="true"]{background:var(--pine); border-color:var(--pine); color:var(--paper-2)}
+.svc-tab[aria-selected="true"] span{color:#b9d8c9}
+.svc-tab[aria-selected="true"] .num{color:#ffb27d}
+.svc-panel{
+  background:var(--card); border:1.5px solid var(--line); border-radius:22px;
+  padding:32px 34px; box-shadow:var(--shadow-sm);
+}
+.svc-panel h3{font-size:1.42rem}
+.svc-panel .lead{color:var(--muted); margin:10px 0 22px; max-width:38rem}
+.svc-list{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:13px 30px}
+.svc-list li{display:flex; gap:10px; font-size:.95rem; line-height:1.5}
+.svc-list svg{color:var(--teal); flex:none; margin-top:4px}
+.proof-note{margin-top:24px;background:var(--teal-soft);border-radius:14px;padding:15px 18px;font-size:.92rem;line-height:1.6}
+.proof-note strong{color:var(--pine)}
+.svc-foot{margin-top:26px; padding-top:22px; border-top:1px solid var(--line); display:flex; flex-wrap:wrap; gap:16px; align-items:center; justify-content:space-between}
+.svc-foot p{font-size:.9rem; color:var(--muted); max-width:26rem}
+.svc-foot p strong{color:var(--ink)}
+
+/* ---------- Projects ---------- */
+.projects{background:var(--paper-2); border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
+.filters{display:flex; flex-wrap:wrap; gap:9px; margin-bottom:14px}
+.filter-btn{
+  font:inherit; font-weight:700; font-size:.9rem; cursor:pointer; min-height:44px;
+  padding:9px 18px; border-radius:999px; border:1.5px solid var(--line-2);
+  background:transparent; color:var(--ink); transition:all .18s;
+}
+.filter-btn:hover{border-color:var(--pine)}
+.filter-btn[aria-pressed="true"]{background:var(--pine); border-color:var(--pine); color:var(--paper-2)}
+.filter-count{font-size:.88rem; color:var(--muted); margin-bottom:26px}
+.proj-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:24px}
+.proj{
+  background:var(--card); border:1.5px solid var(--line); border-radius:22px; overflow:hidden;
+  display:flex; flex-direction:column; box-shadow:var(--shadow-sm);
+}
+.proj[hidden]{display:none}
+.proj-visual{height:196px; position:relative; overflow:hidden; border-bottom:1px solid var(--line)}
+.proj-body{padding:24px 26px 26px; display:flex; flex-direction:column; gap:0; flex:1}
+.proj-meta{display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:12px}
+.tag{font-size:.7rem; font-weight:800; letter-spacing:.07em; text-transform:uppercase; padding:4px 10px; border-radius:999px}
+.tag-live{background:var(--teal); color:#fff}
+.tag-real{background:var(--pine); color:var(--paper-2)}
+.tag-demo{background:var(--orange-soft); color:var(--orange-dark)}
+.tag-cat{background:transparent; border:1px solid var(--line-2); color:var(--muted)}
+.proj h3{font-size:1.28rem}
+.proj .ps{margin-top:12px; font-size:.94rem; color:var(--muted); display:grid; gap:8px}
+.proj .ps b{color:var(--ink); font-weight:700}
+.deliv{list-style:none; display:flex; flex-wrap:wrap; gap:7px; padding:0; margin:16px 0 0}
+.deliv li{font-size:.78rem; font-weight:600; background:var(--paper); border:1px solid var(--line); padding:5px 11px; border-radius:999px}
+.proj-foot{margin-top:auto; padding-top:20px; display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; justify-content:space-between}
+.skills{font-family:ui-monospace,Menlo,Consolas,monospace; font-size:.72rem; color:var(--muted)}
+.proj-link{font-weight:700; font-size:.92rem; text-decoration:none; display:inline-flex; gap:6px; align-items:center; min-height:40px; padding:6px 2px}
+.proj-link:hover{text-decoration:underline}
+
+/* mini visuals (CSS mockups) */
+.v-kasir{background:linear-gradient(135deg,#dcefe6,#fbf3e2)}
+.v-web{background:linear-gradient(135deg,#fde8d7,#fff9ec)}
+.v-katalog{background:linear-gradient(135deg,#e7f0e4,#fbf3e2)}
+.v-dash{background:linear-gradient(135deg,#dcefe6,#eef6f0)}
+.v-feed{background:linear-gradient(135deg,#fde8d7,#fbeedd)}
+.v-admin{background:linear-gradient(135deg,#eef0e6,#fbf3e2)}
+.v-invoice{background:linear-gradient(135deg,#f3ecdc,#fff9ec)}
+.v-kalender{background:linear-gradient(135deg,#dcefe6,#fde8d7)}
+.mock{position:absolute; background:#fff; border:1.5px solid var(--line-2); border-radius:13px; box-shadow:var(--shadow-sm)}
+.mock-kasir{left:50%; top:22px; transform:translateX(-50%); width:300px; max-width:86%; padding:14px 16px}
+.mock-kasir .row{display:flex; justify-content:space-between; font-size:.78rem; padding:7px 0; border-bottom:1px dashed var(--line)}
+.mock-kasir .row b{font-weight:700}
+.mock-kasir .total{display:flex; justify-content:space-between; font-weight:800; padding-top:10px; font-size:.92rem}
+.mock-kasir .warn{margin-top:9px; background:var(--orange-soft); color:var(--orange-dark); font-size:.72rem; font-weight:700; border-radius:8px; padding:6px 10px}
+.mock-web{left:50%; top:26px; transform:translateX(-50%); width:330px; max-width:88%; padding:16px 18px}
+.mock-web .bar{height:8px; border-radius:4px; background:var(--line); margin-bottom:8px}
+.mock-web .bar.w60{width:60%} .mock-web .bar.w85{width:85%} .mock-web .bar.w40{width:40%}
+.mock-web .headline{font-weight:800; letter-spacing:-.02em; font-size:1.02rem; line-height:1.25; margin-bottom:10px}
+.mock-web .headline em{color:var(--teal); font-style:normal}
+.mock-web .cta{display:inline-block; background:var(--orange); color:#fff; font-size:.72rem; font-weight:700; padding:7px 14px; border-radius:999px; margin-top:4px}
+.mock-web .cta.ghost{background:#fff; color:var(--ink); border:1.5px solid var(--ink); margin-left:6px}
+.mock-grid{left:50%; top:24px; transform:translateX(-50%); width:320px; max-width:88%; padding:14px; display:grid; grid-template-columns:repeat(3,1fr); gap:10px}
+.prod{border:1px solid var(--line); border-radius:10px; padding:8px; font-size:.66rem; line-height:1.35}
+.prod i{display:block; height:42px; border-radius:7px; margin-bottom:7px; font-style:normal}
+.prod b{display:block; font-size:.7rem}
+.prod span{color:var(--teal); font-weight:700}
+.mock-sheet{left:50%; top:24px; transform:translateX(-50%); width:340px; max-width:90%; padding:14px 16px}
+.mock-sheet table{width:100%; border-collapse:collapse; font-size:.74rem}
+.mock-sheet th{text-align:left; color:var(--muted); font-size:.64rem; text-transform:uppercase; letter-spacing:.06em; padding:4px 6px; border-bottom:1.5px solid var(--line)}
+.mock-sheet td{padding:6px; border-bottom:1px solid var(--line)}
+.mock-sheet .ok{color:var(--teal); font-weight:700}
+.mock-sheet .low{color:var(--orange-dark); font-weight:700}
+.mock-feed{position:absolute; left:50%; top:20px; transform:translateX(-50%); display:flex; gap:12px}
+.feed-card{width:104px; height:132px; border-radius:12px; padding:11px; color:#fff; font-weight:800; font-size:.74rem; line-height:1.3; box-shadow:var(--shadow-sm); display:flex; flex-direction:column; justify-content:space-between}
+.feed-card small{font-weight:600; font-size:.62rem; opacity:.85}
+.fc1{background:var(--pine)} .fc2{background:var(--orange); transform:translateY(14px)} .fc3{background:var(--teal)}
+.mock-doc{left:50%; top:18px; transform:translateX(-50%); width:270px; max-width:84%; padding:16px 18px}
+.mock-doc .doc-head{display:flex; justify-content:space-between; align-items:center; margin-bottom:12px}
+.mock-doc .doc-head b{letter-spacing:.08em; font-size:.8rem}
+.mock-doc .row{display:flex; justify-content:space-between; font-size:.76rem; padding:6px 0; border-bottom:1px dashed var(--line)}
+.mock-doc .grand{display:flex; justify-content:space-between; font-weight:800; background:var(--paper); border-radius:9px; padding:8px 11px; margin-top:11px; font-size:.85rem}
+.mock-cal{left:50%; top:22px; transform:translateX(-50%); width:330px; max-width:90%; padding:14px 16px}
+.cal-grid{display:grid; grid-template-columns:repeat(7,1fr); gap:6px}
+.cal-grid i{font-style:normal; font-size:.64rem; font-weight:600; text-align:center; padding:6px 0; border-radius:7px; background:var(--paper); color:var(--muted)}
+.cal-grid i.post{background:var(--teal); color:#fff}
+.cal-grid i.promo{background:var(--orange); color:#fff}
+.mock-cal .cal-title{font-weight:800; font-size:.82rem; margin-bottom:10px; display:flex; justify-content:space-between}
+.mock-cal .cal-title span{color:var(--muted); font-weight:600; font-size:.72rem}
+
+/* ---------- Skills ---------- */
+.skill-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:20px}
+.skill-group{border-top:2.5px solid var(--pine); padding-top:18px}
+.skill-group h3{margin-bottom:8px}
+.tier{display:inline-block;font-size:.66rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-bottom:10px}
+.tier-inti{background:var(--pine);color:var(--paper-2)}
+.tier-pendukung{background:var(--teal-soft);color:var(--pine)}
+.tier-tambahan{background:var(--orange-soft);color:var(--orange-dark)}
+.skill-group p{color:var(--muted); font-size:.92rem; margin-bottom:14px}
+.chips{list-style:none; display:flex; flex-wrap:wrap; gap:7px; padding:0; margin:0}
+.chips li{font-size:.82rem; font-weight:600; border:1.5px solid var(--line-2); border-radius:999px; padding:6px 13px; background:var(--card)}
+
+/* ---------- Process ---------- */
+.process{background:var(--pine); color:var(--paper-2)}
+.process .sec-head p{color:#b9d8c9}
+.process .eyebrow{color:#ffb27d}
+.process .eyebrow::before{background:#ffb27d}
+.steps{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(3,1fr); gap:0}
+.step{padding:26px 26px 26px 0; border-top:1px solid rgba(255,255,255,.18)}
+.step .n{font-family:ui-monospace,Menlo,Consolas,monospace; font-size:.8rem; font-weight:700; color:#ffb27d; letter-spacing:.1em}
+.step h3{margin:10px 0 8px; color:#fff}
+.step p{color:#c4ddd0; font-size:.93rem; padding-right:14px}
+
+/* ---------- Pricing ---------- */
+.price-note{
+  display:flex; gap:12px; align-items:flex-start; background:var(--orange-soft);
+  border-radius:14px; padding:16px 19px; font-size:.93rem; margin-bottom:28px; max-width:820px;
+}
+.price-note svg{flex:none; color:var(--orange-dark); margin-top:3px}
+.price-rows{border-top:1.5px solid var(--line-2)}
+.price-row{
+  display:grid; grid-template-columns:1.2fr 1.6fr auto; gap:14px 34px; align-items:center;
+  padding:22px 4px; border-bottom:1.5px solid var(--line);
+}
+.price-row h3{font-size:1.08rem}
+.price-row .desc{color:var(--muted); font-size:.92rem}
+.price-val{text-align:right; white-space:nowrap}
+.price-val small{display:block; color:var(--muted); font-size:.74rem; font-weight:700; letter-spacing:.07em; text-transform:uppercase}
+.price-val b{font-size:1.32rem; letter-spacing:-.02em; color:var(--pine)}
+.price-val .tiers{display:block; font-size:.82rem; color:var(--muted); white-space:normal; margin-top:3px}
+.price-row a{font-weight:700; font-size:.9rem}
+
+/* ---------- Boundaries ---------- */
+.bounds{background:var(--card); border:1.5px solid var(--line); border-radius:22px; padding:34px; display:grid; grid-template-columns:.85fr 1.15fr; gap:36px}
+.bounds h2{font-size:1.7rem}
+.bounds .lead{color:var(--muted); margin-top:12px; font-size:.97rem}
+.bounds ul{list-style:none; margin:0; padding:0; display:grid; gap:0}
+.bounds li{display:flex; gap:13px; padding:15px 0; border-bottom:1px solid var(--line); font-size:.95rem}
+.bounds li:first-child{padding-top:2px}
+.bounds li:last-child{border-bottom:0; padding-bottom:2px}
+.bounds svg{flex:none; color:var(--orange-dark); margin-top:4px}
+.bounds b{font-weight:700}
+
+/* ---------- FAQ ---------- */
+.faq-list{max-width:840px}
+details{border-bottom:1.5px solid var(--line)}
+details:first-of-type{border-top:1.5px solid var(--line)}
+summary{
+  cursor:pointer; font-weight:700; font-size:1.02rem; padding:20px 40px 20px 2px;
+  position:relative; list-style:none; min-height:44px;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"+"; position:absolute; right:6px; top:50%; transform:translateY(-50%);
+  font-size:1.4rem; font-weight:500; color:var(--orange-dark); line-height:1;
+}
+details[open] summary::after{content:"–"}
+details .ans{color:var(--muted); padding:0 34px 22px 2px; font-size:.97rem; max-width:44rem}
+
+/* ---------- Form ---------- */
+.form-sec{background:var(--paper-2); border-top:1px solid var(--line)}
+.form-grid{display:grid; grid-template-columns:1.12fr .88fr; gap:34px; align-items:start}
+form.need{background:var(--card); border:1.5px solid var(--line); border-radius:22px; padding:30px; box-shadow:var(--shadow-sm)}
+.field{margin-bottom:18px}
+.field label{display:block; font-weight:700; font-size:.92rem; margin-bottom:7px}
+.field label .req{color:var(--orange-dark)}
+.field .hint{font-size:.82rem; color:var(--muted); margin-top:5px}
+.field input,.field select,.field textarea{
+  width:100%; font:inherit; font-size:.97rem; color:var(--ink);
+  background:#fff; border:1.5px solid var(--line-2); border-radius:12px;
+  padding:12px 14px; min-height:48px;
+}
+.field textarea{min-height:104px; resize:vertical; line-height:1.55}
+.field input:focus,.field select:focus,.field textarea:focus{outline:3px solid rgba(232,93,16,.35); border-color:var(--orange)}
+.field .err{display:none; color:#b3261e; font-size:.85rem; font-weight:600; margin-top:6px}
+.field.invalid input,.field.invalid select,.field.invalid textarea{border-color:#b3261e}
+.field.invalid .err{display:block}
+.two-col{display:grid; grid-template-columns:1fr 1fr; gap:16px}
+.preview-card{
+  background:var(--pine); color:var(--paper-2); border-radius:22px; padding:28px;
+  position:sticky; top:92px;
+}
+.preview-card h3{color:#fff; font-size:1.18rem}
+.preview-card .sub{color:#b9d8c9; font-size:.9rem; margin:8px 0 18px}
+.preview-box{
+  background:#fff; color:var(--ink); border-radius:14px; padding:17px 18px;
+  font-size:.9rem; line-height:1.6; white-space:pre-wrap; word-break:break-word;
+  min-height:190px; max-height:340px; overflow:auto;
+}
+.preview-actions{display:grid; gap:10px; margin-top:18px}
+.preview-actions .btn{width:100%}
+.btn-ghost-light{background:transparent; color:var(--paper-2); border-color:rgba(255,255,255,.45)}
+.btn-ghost-light:hover{background:rgba(255,255,255,.1)}
+.form-status{font-size:.88rem; margin-top:12px; min-height:1.4em; color:#ffd9bd; font-weight:600}
+
+/* ---------- Footer / float ---------- */
+footer{background:var(--pine-2); color:#c4ddd0; padding:56px 0 110px}
+.foot-grid{display:grid; grid-template-columns:1.3fr 1fr 1fr; gap:36px}
+footer .brand-text strong{color:#fff}
+footer .brand-text span{color:#9fc9b8}
+footer p{font-size:.93rem; max-width:24rem; margin-top:14px}
+footer h3{color:#fff; font-size:.95rem; margin-bottom:14px; letter-spacing:.02em}
+footer ul{list-style:none; margin:0; padding:0; display:grid; gap:9px; font-size:.93rem}
+footer a{color:#e8f3ec; text-decoration:none; display:inline-flex; align-items:center; min-height:34px; padding:3px 0}
+footer a:hover{text-decoration:underline}
+.foot-bottom{margin-top:44px; padding-top:22px; border-top:1px solid rgba(255,255,255,.14); font-size:.85rem; display:flex; flex-wrap:wrap; gap:8px 26px; justify-content:space-between}
+.wa-float{
+  position:fixed; right:18px; z-index:70;
+  bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  display:inline-flex; align-items:center; gap:9px;
+  background:var(--wa); color:#fff; font-weight:800; font-size:.95rem; text-decoration:none;
+  padding:14px 21px; min-height:52px; border-radius:999px; box-shadow:0 14px 30px -10px rgba(23,138,66,.65);
+}
+.wa-float:hover{background:var(--wa-dark)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1020px){
+  .hero-grid{grid-template-columns:1fr; gap:44px}
+  .stage{max-width:560px}
+  .svc-layout{grid-template-columns:1fr}
+  .svc-tabs{grid-template-columns:1fr 1fr}
+  .skill-grid{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .form-grid{grid-template-columns:1fr}
+  .preview-card{position:static}
+  .bounds{grid-template-columns:1fr}
+}
+@media (max-width:860px){
+  nav.main{
+    display:none; position:absolute; top:100%; left:0; right:0;
+    background:var(--paper-2); border-bottom:1.5px solid var(--line);
+    flex-direction:column; padding:12px 18px 18px; gap:2px;
+  }
+  nav.main.open{display:flex}
+  nav.main a{padding:13px 12px; font-size:1rem}
+  .menu-btn{display:grid}
+  .header-cta span{display:none}
+  .header-cta{padding:9px 14px}
+  .proj-grid{grid-template-columns:1fr}
+  .price-row{grid-template-columns:1fr auto}
+  .price-row .desc{grid-column:1 / -1; order:3}
+  .foot-grid{grid-template-columns:1fr; gap:28px}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .sec{padding:56px 0}
+  .hero{padding:42px 0 54px}
+  .wrap{padding:0 18px}
+  .stage{min-height:430px}
+  .browser{width:100%}
+  .dash{grid-template-columns:86px 1fr}
+  .phone{width:172px}
+  .chip-a{display:none}
+  .chip-b{bottom:auto; top:308px; right:0}
+  .svc-tabs{grid-template-columns:1fr}
+  .svc-panel{padding:24px 21px}
+  .svc-list{grid-template-columns:1fr}
+  .skill-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .step{padding-right:0}
+  .bounds{padding:24px 21px}
+  form.need{padding:23px 20px}
+  .two-col{grid-template-columns:1fr}
+  .preview-card{padding:23px 20px}
+  .price-val b{font-size:1.14rem}
+  .hero-cta .btn{flex:1 1 100%}
+  .feed-card{width:92px; height:120px; font-size:.7rem}
+  .brand-text span{font-size:.58rem; letter-spacing:.13em; white-space:nowrap}
+  .brand-text strong{font-size:.96rem}
+  .wa-float{padding:11px 16px; font-size:.9rem; min-height:48px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none !important}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-in">
+    <a class="brand" href="#atas" aria-label="NARAWORKS by Nara M. — ke atas">
+      <span class="brand-mark" aria-hidden="true">N</span>
+      <span class="brand-text"><strong>NARAWORKS</strong><span>by Nara M. · Jasa Digital</span></span>
+    </a>
+    <nav class="main" id="navMain" aria-label="Navigasi utama">
+      <a href="#layanan">Layanan</a>
+      <a href="#proyek">Showcase Aplikasi</a>
+      <a href="#cara-kerja">Cara Kerja</a>
+      <a href="#harga">Harga Awal</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-wa header-cta" href="https://wa.me/13658327991?text=Halo%20NARAWORKS%2C%20saya%20ingin%20diskusi%20kebutuhan%20jasa%20digital." target="_blank" rel="noopener">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 1 1 6.98 3.86zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.07-.1-.23-.16-.48-.28z"/></svg>
+      <span>Chat WhatsApp</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="navMain">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="atas">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-badge"><i aria-hidden="true"></i> Fokus utama: website &amp; aplikasi usaha</span>
+        <h1>Website &amp; aplikasi usaha yang mengikuti <span class="hl">cara Anda bekerja.</span></h1>
+        <p class="hero-sub">Landing page, katalog online, dashboard, sampai aplikasi kasir, stok, keuangan, dan servis — dibuat responsif di HP dan komputer, dengan akun owner/karyawan dan pendampingan sampai Anda terbiasa. Ditambah admin &amp; data, konten &amp; desain, dan template digital dalam satu pintu.</p>
+        <div class="hero-cta">
+          <a class="btn btn-orange" href="#proyek">Lihat contoh proyek</a>
+          <a class="btn btn-outline" href="#formulir">Diskusikan kebutuhan</a>
+        </div>
+        <ul class="hero-points">
+          <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg> Responsif di HP &amp; komputer</li>
+          <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg> Akun owner &amp; karyawan, sinkron antarperangkat</li>
+          <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg> Pendampingan sampai bisa pakai</li>
+        </ul>
+        <p class="hero-who"><strong>Cocok untuk</strong> bisnis &amp; UMKM, online shop, kreator dan personal brand, profesional, pelajar, komunitas &amp; event, sampai startup kecil yang butuh bantuan digital tanpa ribet.</p>
+      </div>
+
+      <div class="stage" aria-hidden="true">
+        <div class="browser">
+          <div class="browser-bar"><i></i><i></i><i></i><span class="browser-url">naraworks.my.id — dashboard usaha</span></div>
+          <div class="dash">
+            <div class="dash-side">
+              <div class="logo">NARAWORKS</div>
+              <ul>
+                <li class="on">Ringkasan</li><li>Kasir</li><li>Stok</li><li>Keuangan</li><li>Laporan</li>
+              </ul>
+            </div>
+            <div class="dash-main">
+              <div class="hello">Selamat pagi, Owner<span>Ringkasan usaha hari ini, tanpa hitung manual.</span></div>
+              <div class="stat-row">
+                <div class="stat hot"><small>Penjualan hari ini</small><b>Rp1.284.500</b></div>
+                <div class="stat"><small>Transaksi</small><b>86 transaksi</b></div>
+              </div>
+              <div class="chart">
+                <small>Penjualan 7 hari terakhir</small>
+                <svg viewBox="0 0 300 74" width="100%" height="64" role="img" aria-label="Grafik batang penjualan">
+                  <g fill="#dcefe6"><rect x="6" y="34" width="30" height="36" rx="5"/><rect x="48" y="24" width="30" height="46" rx="5"/><rect x="90" y="42" width="30" height="28" rx="5"/><rect x="132" y="18" width="30" height="52" rx="5"/><rect x="174" y="28" width="30" height="42" rx="5"/></g>
+                  <rect x="216" y="10" width="30" height="60" rx="5" fill="#0e7c61"/>
+                  <rect x="258" y="20" width="30" height="50" rx="5" fill="#e85d10"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="chip-float chip-a"><b>1 data barang</b>sachet, renteng, dus &amp; karung terhubung</div>
+        <div class="phone">
+          <div class="p-title">Kasir Toko <span class="pill">OWNER</span></div>
+          <div class="p-total"><small>Penjualan hari ini</small><b>Rp1.284.500</b></div>
+          <div class="p-menu">
+            <span><i><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 3h12v18l-2-1.5L14 21l-2-1.5L10 21l-2-1.5L6 21z"/><path d="M9 8h6M9 12h6"/></svg></i>Kasir</span>
+            <span><i><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 8l9-4 9 4v8l-9 4-9-4z"/><path d="M3 8l9 4 9-4M12 12v8"/></svg></i>Stok</span>
+            <span><i><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="20" r="1.6"/><circle cx="17" cy="20" r="1.6"/><path d="M3 3h2l2.4 12h10L20 7H6"/></svg></i>Belanja</span>
+            <span><i><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 20V10M12 20V4M19 20v-8"/></svg></i>Laporan</span>
+          </div>
+          <div class="p-alert"><b>Siap-siap belanja</b><br>Kopi sachet — sisa 6 renteng</div>
+        </div>
+        <div class="chip-float chip-b"><b>Wajib belanja</b>stok menipis langsung masuk daftar</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STRIP -->
+  <div class="strip">
+    <div class="wrap strip-in">
+      <span class="strip-label">Sering dicari</span>
+      <button type="button" data-goto-filter="web">Landing page + WhatsApp</button>
+      <button type="button" data-goto-filter="web">Aplikasi kasir &amp; stok</button>
+      <button type="button" data-goto-filter="web">Website portofolio / company profile</button>
+      <button type="button" data-goto-filter="web">Aplikasi servis &amp; antrian</button>
+      <button type="button" data-goto-filter="admin">Admin online shop</button>
+      <button type="button" data-goto-filter="konten">Feed + caption</button>
+      <button type="button" data-goto-filter="admin">Dashboard spreadsheet</button>
+      <button type="button" data-goto-filter="template">Template invoice</button>
+    </div>
+  </div>
+
+  <!-- LAYANAN -->
+  <section class="sec" id="layanan">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Layanan</span>
+        <h2>Fokus website &amp; aplikasi, dilengkapi layanan digital lain.</h2>
+        <p>Kelompok pertama adalah fokus utama kami: pembuatan website dan aplikasi usaha. Tiga kelompok lain melengkapinya. Anda tidak perlu tahu istilah teknisnya — ceritakan saja pekerjaan yang ingin dibereskan, nanti kami bantu petakan bentuk solusinya, ruang lingkupnya, dan estimasinya sebelum mulai.</p>
+      </div>
+      <div class="svc-layout">
+        <div class="svc-tabs" role="tablist" aria-label="Kelompok layanan">
+          <button class="svc-tab" role="tab" id="tab-web" aria-selected="true" aria-controls="panel-web" data-tab="web">
+            <span class="num">01</span>
+            <span><strong>Website &amp; Aplikasi Sederhana</strong><span>Fokus utama — landing page, katalog, dashboard, aplikasi kasir/stok/keuangan/servis.</span></span>
+          </button>
+          <button class="svc-tab" role="tab" id="tab-admin" aria-selected="false" aria-controls="panel-admin" data-tab="admin" tabindex="-1">
+            <span class="num">02</span>
+            <span><strong>Admin &amp; Data</strong><span>Data entry, rekap, riset, dokumen, dan bantuan admin harian.</span></span>
+          </button>
+          <button class="svc-tab" role="tab" id="tab-konten" aria-selected="false" aria-controls="panel-konten" data-tab="konten" tabindex="-1">
+            <span class="num">03</span>
+            <span><strong>Konten &amp; Desain</strong><span>Feed, poster, presentasi, CV, caption, dan copywriting.</span></span>
+          </button>
+          <button class="svc-tab" role="tab" id="tab-template" aria-selected="false" aria-controls="panel-template" data-tab="template" tabindex="-1">
+            <span class="num">04</span>
+            <span><strong>Template Digital</strong><span>Spreadsheet, invoice, SOP, dan template siap pakai ulang.</span></span>
+          </button>
+        </div>
+
+        <div>
+          <div class="svc-panel" role="tabpanel" id="panel-web" aria-labelledby="tab-web">
+            <h3>Website &amp; Aplikasi Sederhana</h3>
+            <p class="lead">Untuk Anda yang butuh halaman atau alat kerja digital yang jelas tujuannya: menjual, menerima pesanan/pendaftaran, atau mencatat pekerjaan usaha — tanpa fitur berlebihan yang membingungkan. Menu dan alurnya disusun mengikuti kebiasaan Anda dan tim.</p>
+            <ul class="svc-list">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Landing page responsif + tombol WhatsApp</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Website portofolio / company profile</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Katalog online, daftar harga &amp; link-in-bio</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Formulir order / pendaftaran yang menyusun pesan WhatsApp rapi</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Dashboard, statistik &amp; laporan sederhana</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Aplikasi kasir, stok &amp; keuangan usaha</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Aplikasi servis, antrian &amp; pencatatan pekerjaan</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Akun owner / karyawan dengan hak akses berbeda</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Sinkron antarperangkat — HP dan komputer</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Pencarian, filter &amp; riwayat transaksi</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Struk siap cetak / printer (opsional)</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Domain khusus dengan nama alamat sendiri</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Pendampingan penggunaan sampai terbiasa</li>
+            </ul>
+            <p class="proof-note"><strong>Sudah terbukti dipakai:</strong> Aplikasi Toko Irna (proyek nyata untuk usaha keluarga — kasir, stok, akun owner/karyawan, keuangan, statistik, servis HP, dan struk opsional) serta website promosi NARAWORKS yang live di domain khusus dengan formulir WhatsApp. Kemampuan lain di atas ditawarkan sebagai layanan dan digambarkan lewat contoh demo di bawah.</p>
+            <div class="svc-foot">
+              <p><strong>Cocok untuk:</strong> UMKM, online shop, jasa lokal, kreator, komunitas, dan startup kecil.</p>
+              <button class="btn btn-pine" type="button" data-need="Website / Aplikasi Sederhana">Diskusikan layanan ini</button>
+            </div>
+          </div>
+
+          <div class="svc-panel" role="tabpanel" id="panel-admin" aria-labelledby="tab-admin" hidden>
+            <h3>Admin &amp; Data</h3>
+            <p class="lead">Pekerjaan administratif yang menyita waktu, dibereskan dengan format yang rapi dan mudah Anda periksa kembali. Cocok sebagai bantuan per proyek maupun rutin.</p>
+            <ul class="svc-list">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Data entry dan pembersihan data</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Riset internet dan daftar prospek/lead</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Rekap spreadsheet, stok, penjualan &amp; pembukuan</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Penataan dokumen dan file</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Transkripsi Bahasa Indonesia</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Ringkasan dan laporan</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Admin email, kalender, marketplace &amp; media sosial</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Upload/update produk &amp; penataan katalog/daftar harga</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Riset produk, kompetitor &amp; pasar sederhana</li>
+            </ul>
+            <div class="svc-foot">
+              <p><strong>Cocok untuk:</strong> online shop, profesional sibuk, tim kecil, dan pemilik usaha.</p>
+              <button class="btn btn-pine" type="button" data-need="Admin & Data">Diskusikan layanan ini</button>
+            </div>
+          </div>
+
+          <div class="svc-panel" role="tabpanel" id="panel-konten" aria-labelledby="tab-konten" hidden>
+            <h3>Konten &amp; Desain</h3>
+            <p class="lead">Materi promosi dan dokumen yang terlihat profesional dan enak dibaca — dibuat mengikuti identitas brand Anda, bukan sekadar template yang diganti teksnya.</p>
+            <ul class="svc-list">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Feed/carousel Instagram + caption</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Poster, banner, flyer, spanduk</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Logo / branding sederhana</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Presentasi bisnis, kuliah &amp; proposal</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>CV, portofolio &amp; company profile</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Caption, deskripsi produk marketplace &amp; kalender konten</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Artikel/blog/SEO dasar &amp; copywriting landing page</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Proofreading, penyuntingan teks &amp; terjemahan/lokalisasi Inggris–Indonesia sederhana</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Menu digital/QR, undangan digital &amp; layout ebook/dokumen</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Naskah video pendek &amp; ringkasan materi/dokumen</li>
+            </ul>
+            <div class="svc-foot">
+              <p><strong>Cocok untuk:</strong> kreator, online shop, personal brand, pelajar &amp; profesional.</p>
+              <button class="btn btn-pine" type="button" data-need="Konten & Desain">Diskusikan layanan ini</button>
+            </div>
+          </div>
+
+          <div class="svc-panel" role="tabpanel" id="panel-template" aria-labelledby="tab-template" hidden>
+            <h3>Template Digital</h3>
+            <p class="lead">Alat kerja sekali buat, dipakai berkali-kali. Template disusun mengikuti data dan kebiasaan Anda, lengkap dengan panduan singkat cara mengisinya.</p>
+            <ul class="svc-list">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Template pembukuan / stok spreadsheet</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Invoice, penawaran &amp; rekap pembayaran</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Template konten Canva</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>SOP dan checklist kerja</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Kalender konten</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Laporan penjualan</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Katalog / daftar harga</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Formulir order / pendaftaran</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>Prototipe / mockup website &amp; aplikasi</li>
+            </ul>
+            <div class="svc-foot">
+              <p><strong>Cocok untuk:</strong> usaha kecil, freelancer, kreator, dan tim yang ingin kerja lebih tertata.</p>
+              <button class="btn btn-pine" type="button" data-need="Template Digital">Diskusikan layanan ini</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROYEK -->
+  <section class="sec projects" id="proyek">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Showcase Aplikasi</span>
+        <h2>Aplikasi yang pernah dibuat, dan contoh format lainnya.</h2>
+        <p>Setiap kartu diberi label status yang jujur: <strong>Proyek nyata</strong> dan <strong>Live</strong> untuk yang benar-benar dipakai, <strong>Contoh aplikasi internal</strong> untuk alat yang pernah dibuat untuk kebutuhan sendiri, dan <strong>Contoh proyek / demo / konsep</strong> untuk gambaran format yang bisa dibuatkan sesuai kebutuhan Anda. Visualnya berupa mockup ilustrasi, bukan tangkapan layar berisi data asli.</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="Filter kategori proyek">
+        <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">Semua</button>
+        <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">Website &amp; Aplikasi</button>
+        <button class="filter-btn" type="button" data-filter="admin" aria-pressed="false">Admin &amp; Data</button>
+        <button class="filter-btn" type="button" data-filter="konten" aria-pressed="false">Konten &amp; Desain</button>
+        <button class="filter-btn" type="button" data-filter="template" aria-pressed="false">Template</button>
+      </div>
+      <p class="filter-count" id="filterCount" aria-live="polite">Menampilkan 12 contoh proyek.</p>
+
+      <div class="proj-grid" id="projGrid">
+
+        <article class="proj" data-cat="web">
+          <div class="proj-visual v-kasir" aria-hidden="true">
+            <div class="mock mock-kasir">
+              <div class="row"><span>Kopi sachet × 12</span><b>Rp18.000</b></div>
+              <div class="row"><span>Gula pasir 1 kg × 2</span><b>Rp36.000</b></div>
+              <div class="row"><span>Transfer + biaya admin</span><b>Rp105.000</b></div>
+              <div class="total"><span>Total</span><span>Rp159.000</span></div>
+              <div class="warn">Siap-siap belanja: kopi sachet sisa 6 renteng</div>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-meta"><span class="tag tag-real">Proyek nyata · Usaha keluarga</span><span class="tag tag-cat">Website &amp; Aplikasi</span></div>
+            <h3>Aplikasi Toko Irna</h3>
+            <div class="ps">
+              <p><b>Masalah:</b> usaha keluarga mencatat penjualan, stok, jasa (transfer, pulsa, pembayaran), dan servis HP di buku terpisah; stok kemasan besar dan eceran sering tidak sinkron.</p>
+              <p><b>Solusi:</b> aplikasi kasir barang + jasa dalam satu layar, satu data barang untuk sachet/renteng/dus/karung, peringatan “siap-siap” di 60% dan “wajib belanja” di 70%, akun owner &amp; karyawan dengan hak akses berbeda, keuangan dan statistik, pencatatan servis HP, sinkron antarperangkat, serta struk opsional yang siap printer.</p>
+            </div>
+            <ul class="deliv"><li>Kasir barang + jasa</li><li>Stok multi-kemasan</li><li>Peringatan belanja</li><li>Akun owner/karyawan</li><li>Keuangan &amp; statistik</li><li>Servis HP</li><li>Sinkron antarperangkat</li><li>Pencarian &amp; riwayat transaksi</li><li>Struk / printer</li></ul>
+            <div class="proj-foot">
+              <span class="skills">Kemampuan: aplikasi usaha multiperan · stok multi-kemasan · keuangan &amp; statistik</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj" data-cat="web">
+          <div class="proj-visual v-web" aria-hidden="true">
+            <div class="mock mock-web">
+              <div class="headline">Aplikasi kasir &amp; stok, dibuat mengikuti <em>cara toko Anda</em> bekerja.</div>
+              <div class="bar w85"></div><div class="bar w60"></div>
+              <span class="cta">Isi Formulir Kebutuhan</span><span class="cta ghost">Lihat Paket &amp; Harga</span>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-meta"><span class="tag tag-live">Live</span><span class="tag tag-cat">Website &amp; Aplikasi</span></div>
+            <h3>Website Promosi NARAWORKS</h3>
+            <div class="ps">
+              <p><b>Masalah:</b> calon pembeli aplikasi toko butuh penjelasan fitur, paket harga, dan cara memesan yang jelas dalam satu halaman.</p>
+              <p><b>Solusi:</b> landing page layanan dengan penjelasan fitur, paket harga, FAQ, dan formulir kebutuhan yang otomatis menyusun pesan WhatsApp yang rapi.</p>
+            </div>
+            <ul class="deliv"><li>Landing page</li><li>Paket &amp; harga</li><li>FAQ</li><li>Formulir → WhatsApp</li><li>Domain khusus</li><li>Responsif mobile</li></ul>
+            <div class="proj-foot">
+              <span class="skills">Kemampuan: landing page · formulir WhatsApp · domain khusus</span>
+              <a class="proj-link" href="https://naraworks.my.id" target="_blank" rel="noopener">Buka naraworks.my.id
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj" data-cat="web">
+          <div class="proj-visual v-katalog" aria-hidden="true">
+            <div class="mock mock-grid">
+              <div class="prod"><i style="background:#f3d9b8"></i><b>Paket A</b><span>Rp49 rb</span></div>
+              <div class="prod"><i style="background:#cfe6da"></i><b>Paket B</b><span>Rp79 rb</span></div>
+              <div class="prod"><i style="background:#f6c9a8"></i><b>Paket C</b><span>Rp99 rb</span></div>
+              <div class="prod"><i style="background:#e4ddc8"></i><b>Paket D</b><span>Rp129 rb</span></div>
+              <div class="prod"><i style="background:#d9e8d2"></i><b>Paket E</b><span>Rp149 rb</span></div>
+              <div class="prod"><i style="background:#f3d9b8"></i><b>Paket F</b><span>Rp179 rb</span></div>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-meta"><span class="tag tag-demo">Contoh proyek · Demo</span><span class="tag tag-cat">Website &amp; Aplikasi</span></div>
+            <h3>Katalog Produk + WhatsApp</h3>
+            <div class="ps">
+              <p><b>Masalah:</b> pembeli bertanya harga dan stok satu per satu lewat chat, padahal daftar produknya sudah ada.</p>
+              <p><b>Solusi:</b> halaman katalog yang ringan dibuka di HP, produk terkelompok per kategori, dan setiap produk punya tombol pesan yang langsung membuka WhatsApp dengan teks pesanan terisi.</p>
+            </div>
+            <ul class="deliv"><li>Katalog per kategori</li><li>Pencarian &amp; filter produk</li><li>Tombol pesan WhatsApp</li><li>Daftar harga</li><li>Link-in-bio</li></ul>
+            <div class="proj-foot"><span class="skills">Kemampuan: katalog online · pencarian/filter · tombol pesan WhatsApp</span></div>
+          </div>
+        </article>
+
+        <article class="proj" data-cat="web">
+          <div class="proj-visual v-dash" aria-hidden="true">
+            <div class="mock mock-sheet">
+              <table>
+                <tr><th>Antrian</th><th>Pekerjaan</th><th>Status</th></tr>
+                <tr><td>A-01</td><td>Servis HP — ganti layar</td><td class="ok">Selesai</td></tr>
+                <tr><td>A-02</td><td>Servis laptop — instal ulang</td><td class="low">Dikerjakan</td></tr>
+                <tr><td>A-03</td><td>Servis HP — baterai</td><td class="low">Menunggu</td></tr>
+              </table>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-meta"><span class="tag tag-demo">Konsep · Demo</span><span class="tag tag-cat">Website &amp; Aplikasi</span></div>
+            <h3>Konsep Aplikasi Servis &amp; Antrian</h3>
+            <div class="ps">
+              <p><b>Masalah:</b> barang servis dan urutan antrian dicatat di kertas, pelanggan sering bertanya status, dan riwayat pekerjaan sulit dicari lagi.</p>
+              <p><b>Solusi:</b> aplikasi pencatatan servis dengan nomor antrian, status pekerjaan, pencarian riwayat pelanggan, dan ringkasan pekerjaan selesai — bisa dibuka owner dan karyawan dengan hak akses berbeda.</p>
+            </div>
+            <ul class="deliv"><li>Antrian &amp; status servis</li><li>Pencarian riwayat</li><li>Akun owner/karyawan</li><li>Statistik pekerjaan</li></ul>
+            <div class="proj-foot"><span class="skills">HTML · CSS · JavaScript</span></div>
+          </div>
+        </article>
+
+        <article class="proj" data-cat="web">
+          <div class="proj-visual v-web" aria-hidden="true">
+            <div class="mock mock-web">
+              <div class="headline">Profil usaha yang rapi, <em>mudah dipercaya</em> calon pelanggan.</div>
+              <div class="bar w85"></div><div class="bar w40"></div>
+              <span class="cta">Chat WhatsApp</span><span class="cta ghost">Lihat Layanan</span>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-meta"><span class="tag tag-demo">Contoh proyek · Demo</span><span class="tag tag-cat">Website &amp; Aplikasi</span></div>
+            <h3>Website Portofolio / Company Profile</h3>
+            <div class="ps">
+              <p><b>Masalah:</b> calon pelanggan hanya menemukan akun media sosial, tanpa halaman resmi yang menjelaskan layanan, contoh hasil, dan cara menghubungi.</p>
+              <p><b>Solusi:</b> website profil responsif berisi layanan, contoh proyek, harga awal, FAQ, dan formulir kebutuhan — bisa memakai domain khusus dan ditautkan dari bio media sosial.</p>
+            </div>
+            <ul class="deliv"><li>Profil &amp; layanan</li><li>Contoh proyek</li><li>Formulir → WhatsApp</li><li>Domain khusus</li><li>Link-in-bio</li></ul>
+            <div class="proj-foot"><span class="skills">HTML · CSS · JavaScript · Copywriting</span></div>
+          </div>
+        </article>
+
+        <article class="proj" data-cat="web">
+          <div class="proj-visual v-dash" aria-hidden="true">
+            <div class="mock mock-sheet">
+              <table>
+                <tr><th>Proyek</th><th>Bid</th><th>Status</th></tr>
+                <tr><td>Desain feed promo</td><td>Rp325 rb</td><td class="low">Menunggu</td></tr>
+                <tr><td>Data entry 100 baris</td><td>Rp85 rb</td><td class="ok">Berjalan</td></tr>
+                <tr><td>Landing page katalog</td><td>Rp350 rb</td><td class="ok">Selesai</td></tr>
+              </table>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-meta"><span class="tag tag-demo">Contoh aplikasi · Proyek internal</span><span class="tag tag-cat">Website &amp; Aplikasi</span></div>
+            <h3>Studio Freelance</h3>
+            <div class="ps">
+              <p><b>Masalah:</b> pekerjaan freelance tersebar di banyak catatan — bid yang diajukan, harga jasa, dan brief desain sulit dipantau dalam satu tempat.</p>
+              <p><b>Solusi:</b> aplikasi web internal berisi pipeline proyek dan bid, kalkulator harga jasa, serta penyusun prompt desain dari brief Bahasa Indonesia.</p>
+            </div>
+            <ul class="deliv"><li>Pipeline proyek &amp; bid</li><li>Kalkulator harga jasa</li><li>Penyusun prompt desain</li><li>Dashboard ringkas</li></ul>
+            <div class="proj-foot"><span class="skills">Kemampuan: aplikasi web interaktif · kalkulator · formulir terstruktur</span></div>
+          </div>
+        </article>
+
+        <article class="proj" data-cat="web">
+          <div class="proj-visual v-web" aria-hidden="true">
+            <div class="mock mock-web">
+              <div class="headline">Indonesian localization that reads <em>natural</em>, not translated.</div>
+              <div class="bar w85"></div><div class="bar w60"></div>
+              <span class="cta">See Samples</span><span class="cta ghost">Start a Project</span>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-meta"><span class="tag tag-demo">Contoh proyek · Demo</span><span class="tag tag-cat">Website &amp; Aplikasi</span></div>
+            <h3>Landing Page Layanan Lokalisasi</h3>
+            <div class="ps">
+              <p><b>Masalah:</b> penawaran jasa Bahasa Indonesia untuk klien internasional butuh halaman yang menjelaskan layanan dan contoh hasil secara meyakinkan dalam Bahasa Inggris sederhana.</p>
+              <p><b>Solusi:</b> contoh landing page berbahasa Inggris sederhana berisi layanan lokalisasi, contoh hasil, dan ajakan menghubungi — dibuat sebagai contoh format penawaran.</p>
+            </div>
+            <ul class="deliv"><li>Landing page Bahasa Inggris sederhana</li><li>Contoh hasil lokalisasi</li><li>Copywriting penawaran</li></ul>
+            <div class="proj-foot"><span class="skills">Kemampuan: landing page · lokalisasi sederhana · copywriting</span></div>
+          </div>
+        </article>
+
+        <article class="proj" data-cat="admin">
+          <div class="proj-visual v-dash" aria-hidden="true">
+            <div class="mock mock-sheet">
+              <table>
+                <tr><th>Barang</th><th>Stok</th><th>Status</th></tr>
+                <tr><td>Kopi sachet</td><td>42 renteng</td><td class="ok">Aman</td></tr>
+                <tr><td>Gula pasir 1 kg</td><td>8 kg</td><td class="low">Siap-siap</td></tr>
+                <tr><td>Minyak goreng 1 L</td><td>3 pcs</td><td class="low">Wajib belanja</td></tr>
+                <tr><td>Telur</td><td>5 karpet</td><td class="ok">Aman</td></tr>
+              </table>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-meta"><span class="tag tag-demo">Konsep · Demo</span><span class="tag tag-cat">Admin &amp; Data</span></div>
+            <h3>Konsep Dashboard Stok &amp; Pembukuan</h3>
+            <div class="ps">
+              <p><b>Masalah:</b> catatan stok dan uang tersebar di beberapa buku dan chat, sehingga sulit tahu barang apa yang harus dibeli dan berapa keuntungan bulan ini.</p>
+              <p><b>Solusi:</b> satu spreadsheet terstruktur berisi stok, penjualan, pengeluaran, dan ringkasan otomatis — tinggal isi transaksi, rekapnya terhitung sendiri.</p>
+            </div>
+            <ul class="deliv"><li>Rekap stok</li><li>Pembukuan sederhana</li><li>Ringkasan otomatis</li><li>Panduan pengisian</li></ul>
+            <div class="proj-foot"><span class="skills">Spreadsheet · Data entry</span></div>
+          </div>
+        </article>
+
+        <article class="proj" data-cat="konten">
+          <div class="proj-visual v-feed" aria-hidden="true">
+            <div class="mock-feed">
+              <div class="feed-card fc1"><small>PROMO MINGGU INI</small>Diskon s.d. 20%<small>Geser untuk lihat →</small></div>
+              <div class="feed-card fc2"><small>TIPS SINGKAT</small>3 cara hemat belanja<small>Simpan dulu</small></div>
+              <div class="feed-card fc3"><small>PRODUK BARU</small>Sudah ready di toko<small>Pesan via WhatsApp</small></div>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-meta"><span class="tag tag-demo">Contoh proyek · Demo</span><span class="tag tag-cat">Konten &amp; Desain</span></div>
+            <h3>Paket Feed + Caption</h3>
+            <div class="ps">
+              <p><b>Masalah:</b> akun usaha jarang posting karena bingung mau desain apa dan menulis caption apa, padahal produknya bagus.</p>
+              <p><b>Solusi:</b> satu paket feed/carousel dengan gaya visual yang konsisten plus caption siap posting, disusun mengikuti tema promosi, edukasi, dan testimoni produk.</p>
+            </div>
+            <ul class="deliv"><li>Desain feed/carousel</li><li>Caption siap posting</li><li>Gaya visual konsisten</li><li>Hashtag relevan</li></ul>
+            <div class="proj-foot"><span class="skills">Canva · Copywriting</span></div>
+          </div>
+        </article>
+
+        <article class="proj" data-cat="admin">
+          <div class="proj-visual v-admin" aria-hidden="true">
+            <div class="mock mock-sheet">
+              <table>
+                <tr><th>Pesanan</th><th>Produk</th><th>Status</th></tr>
+                <tr><td>#1042</td><td>Paket skincare</td><td class="ok">Terkirim</td></tr>
+                <tr><td>#1043</td><td>Hijab voal</td><td class="ok">Dikemas</td></tr>
+                <tr><td>#1044</td><td>Tas rajut</td><td class="low">Menunggu bayar</td></tr>
+                <tr><td>#1045</td><td>Paket skincare</td><td class="ok">Terkirim</td></tr>
+              </table>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-meta"><span class="tag tag-demo">Contoh alur kerja · Demo</span><span class="tag tag-cat">Admin &amp; Data</span></div>
+            <h3>Admin Online Shop &amp; Data Entry</h3>
+            <div class="ps">
+              <p><b>Masalah:</b> pesanan dari beberapa kanal tercampur, data produk dan pelanggan tidak rapi, dan rekap penjualan selalu tertunda.</p>
+              <p><b>Solusi:</b> alur admin yang tertata — data pesanan dan produk dibersihkan, status pengiriman terpantau, dan rekap penjualan diserahkan dalam format yang mudah diperiksa.</p>
+            </div>
+            <ul class="deliv"><li>Data entry rapi</li><li>Rekap pesanan</li><li>Daftar prospek</li><li>Laporan berkala</li></ul>
+            <div class="proj-foot"><span class="skills">Spreadsheet · Riset internet</span></div>
+          </div>
+        </article>
+
+        <article class="proj" data-cat="template">
+          <div class="proj-visual v-invoice" aria-hidden="true">
+            <div class="mock mock-doc">
+              <div class="doc-head"><b>INVOICE</b><span class="pill">NARAWORKS</span></div>
+              <div class="row"><span>Landing page sederhana</span><b>Rp350.000</b></div>
+              <div class="row"><span>Paket feed + caption</span><b>Rp150.000</b></div>
+              <div class="grand"><span>Total</span><span>Rp500.000</span></div>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-meta"><span class="tag tag-demo">Contoh template · Demo</span><span class="tag tag-cat">Template</span></div>
+            <h3>Invoice &amp; Penawaran Digital</h3>
+            <div class="ps">
+              <p><b>Masalah:</b> penawaran harga dan tagihan masih dikirim sebagai teks chat biasa, terlihat kurang profesional dan sulit dilacak.</p>
+              <p><b>Solusi:</b> template invoice dan penawaran dengan identitas brand Anda, rincian item, total otomatis, dan rekap pembayaran yang terhubung.</p>
+            </div>
+            <ul class="deliv"><li>Template invoice</li><li>Template penawaran</li><li>Total otomatis</li><li>Rekap pembayaran</li></ul>
+            <div class="proj-foot"><span class="skills">Spreadsheet · Canva</span></div>
+          </div>
+        </article>
+
+        <article class="proj" data-cat="template">
+          <div class="proj-visual v-kalender" aria-hidden="true">
+            <div class="mock mock-cal">
+              <div class="cal-title">Kalender Konten <span>30 hari</span></div>
+              <div class="cal-grid">
+                <i>1</i><i class="post">2</i><i>3</i><i class="post">4</i><i>5</i><i class="promo">6</i><i>7</i>
+                <i class="post">8</i><i>9</i><i class="post">10</i><i>11</i><i class="post">12</i><i>13</i><i class="promo">14</i>
+                <i>15</i><i class="post">16</i><i>17</i><i class="post">18</i><i>19</i><i class="promo">20</i><i>21</i>
+                <i class="post">22</i><i>23</i><i class="post">24</i><i>25</i><i class="post">26</i><i>27</i><i class="promo">28</i>
+              </div>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-meta"><span class="tag tag-demo">Contoh template · Demo</span><span class="tag tag-cat">Template</span></div>
+            <h3>Kalender Konten 30 Hari</h3>
+            <div class="ps">
+              <p><b>Masalah:</b> ide konten muncul dadakan, jadwal posting bolong-bolong, dan tema promosi terasa monoton.</p>
+              <p><b>Solusi:</b> kalender 30 hari berisi tema, format, dan draf caption per hari — Anda tinggal mengikuti jadwal dan menyesuaikan seperlunya.</p>
+            </div>
+            <ul class="deliv"><li>Jadwal 30 hari</li><li>Tema &amp; format</li><li>Draf caption</li><li>Checklist posting</li></ul>
+            <div class="proj-foot"><span class="skills">Spreadsheet · Copywriting</span></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- KEAHLIAN -->
+  <section class="sec" id="keahlian">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Keahlian</span>
+        <h2>Alat dan kemampuan yang dipakai sehari-hari.</h2>
+        <p>Dikelompokkan menjadi <strong>kemampuan inti</strong>, <strong>kemampuan pendukung</strong>, dan <strong>layanan tambahan</strong> — ditulis apa adanya, tanpa klaim berlebihan. Kalau kebutuhan Anda berada di luar daftar ini, tanyakan dulu — akan dijawab jujur bisa atau tidaknya.</p>
+      </div>
+      <div class="skill-grid">
+        <div class="skill-group">
+          <span class="tier tier-inti">Kemampuan Inti</span>
+          <h3>Web &amp; Aplikasi</h3>
+          <p>Membangun halaman dan aplikasi usaha yang cepat dibuka dan nyaman di HP maupun komputer.</p>
+          <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python dasar</li><li>Website responsif</li><li>Landing page</li><li>Company profile &amp; portofolio</li><li>Katalog online &amp; link-in-bio</li><li>Formulir order/pendaftaran</li><li>Formulir → WhatsApp</li><li>Domain khusus</li><li>Prototipe / mockup website &amp; aplikasi</li><li>Menu digital / QR</li><li>Undangan digital</li></ul>
+        </div>
+        <div class="skill-group">
+          <span class="tier tier-inti">Kemampuan Inti</span>
+          <h3>Fitur Aplikasi Usaha</h3>
+          <p>Fitur pencatatan yang mengikuti alur kerja owner dan karyawan sehari-hari.</p>
+          <ul class="chips"><li>Aplikasi kasir &amp; stok</li><li>Keuangan usaha</li><li>Servis &amp; antrian</li><li>Pencatatan pekerjaan</li><li>Akun &amp; hak akses</li><li>Sinkron antarperangkat</li><li>Pencarian &amp; filter</li><li>Riwayat transaksi</li><li>Dashboard &amp; statistik</li><li>Visualisasi data sederhana</li><li>Laporan sederhana</li><li>Struk &amp; printer</li></ul>
+        </div>
+        <div class="skill-group">
+          <span class="tier tier-pendukung">Kemampuan Pendukung</span>
+          <h3>Data &amp; Admin</h3>
+          <p>Merapikan data dan pekerjaan administratif menjadi format yang mudah diperiksa.</p>
+          <ul class="chips"><li>Data entry</li><li>Pembersihan data</li><li>Riset internet &amp; daftar lead</li><li>Riset produk / kompetitor / pasar sederhana</li><li>Upload &amp; update produk</li><li>Penataan katalog &amp; daftar harga</li><li>Spreadsheet &amp; rumus</li><li>Penataan tabel &amp; dokumen</li><li>Rekap &amp; pembukuan</li><li>Rekap stok &amp; penjualan</li><li>Penataan dokumen</li><li>Transkripsi Bahasa Indonesia</li><li>Admin marketplace</li><li>Admin media sosial</li><li>Admin email &amp; kalender</li><li>Bantuan virtual / admin</li></ul>
+        </div>
+        <div class="skill-group">
+          <span class="tier tier-pendukung">Kemampuan Pendukung</span>
+          <h3>Konten &amp; Desain</h3>
+          <p>Materi visual yang konsisten dengan identitas brand Anda.</p>
+          <ul class="chips"><li>Canva</li><li>Feed &amp; carousel</li><li>Poster &amp; banner</li><li>Logo sederhana</li><li>Presentasi</li><li>CV &amp; portofolio</li><li>Company profile</li><li>Kalender konten</li><li>Layout ebook &amp; dokumen</li><li>Naskah video pendek</li></ul>
+        </div>
+        <div class="skill-group">
+          <span class="tier tier-pendukung">Kemampuan Pendukung</span>
+          <h3>Bahasa &amp; Tulisan</h3>
+          <p>Teks Bahasa Indonesia yang jelas, rapi, dan enak dibaca calon pelanggan.</p>
+          <ul class="chips"><li>Copywriting</li><li>Caption</li><li>Deskripsi produk</li><li>Artikel &amp; SEO dasar</li><li>Proofreading &amp; penyuntingan</li><li>Lokalisasi Inggris–Indonesia sederhana</li><li>Ringkasan materi &amp; dokumen</li></ul>
+        </div>
+        <div class="skill-group">
+          <span class="tier tier-tambahan">Layanan Tambahan</span>
+          <h3>Template &amp; Pendampingan</h3>
+          <p>Alat kerja siap pakai ulang, plus panduan sampai Anda bisa memakainya sendiri.</p>
+          <ul class="chips"><li>Template invoice &amp; penawaran</li><li>SOP &amp; checklist</li><li>Template laporan</li><li>Template pembukuan/stok</li><li>Formulir &amp; checklist</li><li>Panduan penggunaan</li><li>Pendampingan pemakaian</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARA KERJA -->
+  <section class="sec process" id="cara-kerja">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Cara Kerja</span>
+        <h2>Jelas dari awal, tidak ada kejutan di tengah jalan.</h2>
+        <p>Setiap pekerjaan melewati tahapan yang sama, supaya Anda tahu apa yang dikerjakan, berapa estimasinya, dan kapan hasilnya diterima.</p>
+      </div>
+      <ol class="steps">
+        <li class="step"><span class="n">LANGKAH 01</span><h3>Ceritakan kebutuhan</h3><p>Isi formulir di bawah atau chat langsung. Ceritakan masalahnya dengan bahasa sehari-hari, tidak perlu istilah teknis.</p></li>
+        <li class="step"><span class="n">LANGKAH 02</span><h3>Gambaran solusi &amp; estimasi</h3><p>Anda menerima gambaran bentuk hasil, ruang lingkup pekerjaan, estimasi biaya, dan perkiraan waktu sebelum memutuskan.</p></li>
+        <li class="step"><span class="n">LANGKAH 03</span><h3>DP / kesepakatan</h3><p>Setelah sepakat, pekerjaan dimulai dengan DP atau kesepakatan pembayaran yang dibicarakan di awal.</p></li>
+        <li class="step"><span class="n">LANGKAH 04</span><h3>Pengerjaan &amp; update</h3><p>Anda menerima kabar perkembangan di titik-titik penting, bukan dibiarkan menunggu tanpa berita.</p></li>
+        <li class="step"><span class="n">LANGKAH 05</span><h3>Revisi minor</h3><p>Penyesuaian kecil sesuai ruang lingkup awal dikerjakan sebagai revisi terstruktur, supaya hasilnya pas.</p></li>
+        <li class="step"><span class="n">LANGKAH 06</span><h3>Serah terima &amp; panduan</h3><p>Hasil diserahkan lengkap dengan panduan singkat cara memakai atau mengelolanya sendiri.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- HARGA -->
+  <section class="sec" id="harga">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Harga Awal</span>
+        <h2>Patokan awal supaya Anda bisa memperkirakan budget.</h2>
+      </div>
+      <div class="price-note">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+        <p>Harga di bawah adalah <strong>harga awal yang tidak mengikat</strong>. Harga final ditentukan setelah ruang lingkup pekerjaan jelas — jumlah data, jumlah halaman/desain, dan fitur yang diminta — dan selalu disepakati sebelum pengerjaan dimulai.</p>
+      </div>
+      <div class="price-rows">
+        <div class="price-row">
+          <h3>Data entry</h3>
+          <p class="desc">Input dan perapihan data ke spreadsheet dengan format yang konsisten dan mudah diperiksa.</p>
+          <div class="price-val"><small>Mulai</small><b>Rp50 ribu</b><span class="tiers">50 baris Rp50 rb · 100 baris Rp85 rb · 200 baris Rp150 rb</span></div>
+        </div>
+        <div class="price-row">
+          <h3>Landing page sederhana</h3>
+          <p class="desc">Satu halaman promosi produk/jasa, katalog, atau link-in-bio dengan tombol WhatsApp, responsif di HP, dan copywriting dasar. Website portofolio/company profile dan domain khusus bisa didiskusikan.</p>
+          <div class="price-val"><small>Mulai</small><b>Rp350 ribu</b></div>
+        </div>
+        <div class="price-row">
+          <h3>Paket feed + caption</h3>
+          <p class="desc">Desain feed/carousel Instagram dengan gaya konsisten, lengkap dengan caption siap posting.</p>
+          <div class="price-val"><small>Mulai</small><b>Rp150 ribu</b></div>
+        </div>
+        <div class="price-row">
+          <h3>Dashboard / template spreadsheet</h3>
+          <p class="desc">Template stok, pembukuan, atau laporan dengan rekap otomatis dan panduan pengisian.</p>
+          <div class="price-val"><small>Mulai</small><b>Rp150 ribu</b></div>
+        </div>
+        <div class="price-row">
+          <h3>Aplikasi kasir &amp; stok</h3>
+          <p class="desc">Aplikasi kasir, stok, keuangan, servis, atau pencatatan usaha yang mengikuti alur kerja Anda — termasuk akun owner/karyawan dan sinkron antarperangkat. Detail paket aplikasi toko ada di website utama.</p>
+          <div class="price-val"><small>Mulai</small><b>Rp500 ribu</b><span class="tiers"><a href="https://naraworks.my.id" target="_blank" rel="noopener">Lihat paket di naraworks.my.id</a></span></div>
+        </div>
+        <div class="price-row">
+          <h3>Admin / virtual assistant</h3>
+          <p class="desc">Bantuan admin berbasis proyek atau rutin: email, kalender, marketplace, media sosial, dan riset.</p>
+          <div class="price-val"><small>Estimasi</small><b>Per proyek</b><span class="tiers">Dihitung setelah kebutuhan jelas</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BATASAN -->
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="bounds">
+        <div>
+          <span class="eyebrow">Batasan yang Jujur</span>
+          <h2>Supaya sama-sama enak sejak awal.</h2>
+          <p class="lead">Batasan ini bukan untuk mempersulit, melainkan supaya pekerjaan berjalan aman, adil, dan hasilnya benar-benar bisa Anda pertanggungjawabkan.</p>
+        </div>
+        <ul>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17.5h.01"/></svg><span><b>Tidak mengerjakan ujian, skripsi, atau tugas yang dinilai</b> atas nama klien. Bantuan belajar, presentasi, dan penataan dokumen tetap bisa didiskusikan.</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17.5h.01"/></svg><span><b>Pembukuan adalah rekap dan pemeriksaan internal,</b> bukan audit dan bukan opini auditor.</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><span><b>Tidak mengklaim keahlian medis, hukum, atau audit keuangan.</b> Untuk hal-hal tersebut, silakan berkonsultasi dengan profesional di bidangnya; kami membantu sisi digital dan administratifnya saja.</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span><b>Tidak pernah meminta password, OTP, atau PIN.</b> Kalau ada yang meminta atas nama NARAWORKS, itu bukan kami.</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><span><b>Fitur besar di luar kesepakatan dihitung terpisah</b> dan dibicarakan dulu sebelum dikerjakan — tidak ada tagihan kejutan.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec" id="faq" style="padding-top:8px">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Tanya Jawab</span>
+        <h2>Pertanyaan yang sering muncul.</h2>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>Bisa request menu atau alur sesuai cara kerja saya?</summary>
+          <p class="ans">Bisa, dan itu memang pendekatan kami. Untuk website, aplikasi sederhana, maupun template, menu dan alurnya disusun mengikuti kebiasaan Anda — bukan Anda yang dipaksa menyesuaikan diri dengan alat yang sudah jadi. Sampaikan saja alur yang Anda inginkan saat diskusi awal.</p>
+        </details>
+        <details>
+          <summary>Berapa lama pengerjaannya?</summary>
+          <p class="ans">Tergantung ruang lingkupnya. Pekerjaan kecil seperti data entry atau paket feed biasanya selesai dalam hitungan hari, sedangkan landing page dan aplikasi sederhana membutuhkan waktu lebih lama. Estimasi waktu selalu disampaikan di awal, sebelum Anda memutuskan.</p>
+        </details>
+        <details>
+          <summary>Revisinya bagaimana?</summary>
+          <p class="ans">Revisi minor yang masih berada dalam ruang lingkup kesepakatan awal termasuk dalam pengerjaan dan dilakukan secara terstruktur. Perubahan besar atau fitur baru di luar kesepakatan akan dibicarakan dulu sebagai pekerjaan tambahan, supaya tidak ada biaya yang muncul tiba-tiba.</p>
+        </details>
+        <details>
+          <summary>Pembayarannya seperti apa?</summary>
+          <p class="ans">Umumnya dimulai dengan DP atau kesepakatan pembayaran di awal, lalu pelunasan setelah hasil siap diserahkan. Skema pastinya dibicarakan saat estimasi disampaikan, menyesuaikan jenis dan ukuran pekerjaannya.</p>
+        </details>
+        <details>
+          <summary>Apakah harus UMKM untuk memesan?</summary>
+          <p class="ans">Tidak. Layanan NARAWORKS terbuka untuk online shop, kreator dan personal brand, profesional, pelajar, komunitas dan event, sampai startup kecil. Selama kebutuhannya seputar website/aplikasi sederhana, admin &amp; data, konten &amp; desain, atau template digital, silakan diskusikan.</p>
+        </details>
+        <details>
+          <summary>Apakah data saya aman?</summary>
+          <p class="ans">Data yang Anda kirim hanya dipakai untuk mengerjakan pesanan Anda. Kami tidak pernah meminta password, OTP, atau PIN, dan Anda tidak perlu membagikannya untuk layanan apa pun. Untuk pekerjaan admin yang membutuhkan akses, cara akses yang aman akan dibicarakan terlebih dahulu.</p>
+        </details>
+        <details>
+          <summary>Bisakah aplikasi dipakai owner dan karyawan di perangkat berbeda?</summary>
+          <p class="ans">Bisa. Aplikasi usaha dapat dibuat dengan akun owner dan karyawan yang hak aksesnya berbeda — misalnya karyawan hanya kasir dan stok, sedangkan keuangan dan pengaturan hanya untuk owner — dan datanya sinkron antarperangkat. Kebutuhan persisnya dibicarakan saat diskusi awal.</p>
+        </details>
+        <details>
+          <summary>Bisakah website memakai domain khusus, dan apakah diajari cara memakainya?</summary>
+          <p class="ans">Bisa. Website dapat memakai nama alamat sendiri (domain khusus) seperti website utama kami, dan setiap serah terima dilengkapi panduan singkat plus pendampingan penggunaan sampai Anda terbiasa mengelolanya.</p>
+        </details>
+        <details>
+          <summary>Bisa mulai dari contoh kecil dulu?</summary>
+          <p class="ans">Sangat bisa, dan itu cara yang kami sarankan kalau Anda baru pertama kali memesan. Mulai dari satu landing page, satu paket feed, atau data entry 50 baris — setelah cocok dengan cara kerjanya, baru lanjut ke pekerjaan yang lebih besar.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMULIR -->
+  <section class="sec form-sec" id="formulir">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Formulir Kebutuhan</span>
+        <h2>Ceritakan kebutuhan Anda, kami susunkan pesannya.</h2>
+        <p>Isi formulir singkat ini, periksa pratinjau pesannya, lalu kirim lewat WhatsApp. Formulir ini hanya menyusun pesan di perangkat Anda — tidak ada data yang disimpan ke server.</p>
+      </div>
+      <div class="form-grid">
+        <form class="need" id="needForm" novalidate>
+          <div class="field" id="f-nama">
+            <label for="nama">Nama / nama brand <span class="req" aria-hidden="true">*</span></label>
+            <input id="nama" name="nama" type="text" autocomplete="name" placeholder="Contoh: Toko Berkah / Rina" />
+            <p class="err">Mohon isi nama atau nama brand Anda.</p>
+          </div>
+          <div class="two-col">
+            <div class="field" id="f-jenis">
+              <label for="jenis">Jenis kebutuhan <span class="req" aria-hidden="true">*</span></label>
+              <select id="jenis" name="jenis">
+                <option value="">— Pilih jenis kebutuhan —</option>
+                <option>Website / Aplikasi Sederhana</option>
+                <option>Admin &amp; Data</option>
+                <option>Konten &amp; Desain</option>
+                <option>Template Digital</option>
+                <option>Lainnya / belum yakin</option>
+              </select>
+              <p class="err">Mohon pilih jenis kebutuhannya.</p>
+            </div>
+            <div class="field">
+              <label for="target">Target pengguna</label>
+              <input id="target" name="target" type="text" placeholder="Contoh: pembeli online shop, karyawan toko" />
+            </div>
+          </div>
+          <div class="field" id="f-gambaran">
+            <label for="gambaran">Gambaran pekerjaan <span class="req" aria-hidden="true">*</span></label>
+            <textarea id="gambaran" name="gambaran" placeholder="Contoh: Saya butuh landing page untuk katalog produk skincare, ada tombol pesan WhatsApp, sekitar 20 produk."></textarea>
+            <p class="hint">Tulis dengan bahasa sehari-hari saja. Semakin jelas masalahnya, semakin tepat estimasinya.</p>
+            <p class="err">Mohon ceritakan gambaran pekerjaannya, singkat saja tidak apa-apa.</p>
+          </div>
+          <div class="two-col">
+            <div class="field">
+              <label for="deadline">Deadline</label>
+              <input id="deadline" name="deadline" type="text" placeholder="Contoh: akhir bulan ini / fleksibel" />
+            </div>
+            <div class="field">
+              <label for="budget">Budget kisaran</label>
+              <select id="budget" name="budget">
+                <option value="">— Belum ditentukan —</option>
+                <option>Di bawah Rp150 ribu</option>
+                <option>Rp150–350 ribu</option>
+                <option>Rp350–750 ribu</option>
+                <option>Rp750 ribu – Rp1,5 juta</option>
+                <option>Di atas Rp1,5 juta</option>
+                <option>Minta rekomendasi dulu</option>
+              </select>
+            </div>
+          </div>
+          <div class="field" style="margin-bottom:4px">
+            <label for="referensi">Tautan referensi <span style="font-weight:500;color:var(--muted)">(opsional)</span></label>
+            <input id="referensi" name="referensi" type="url" inputmode="url" placeholder="https://contoh-referensi.com" />
+            <p class="hint">Kalau ada contoh tampilan atau format yang Anda sukai, tempel tautannya di sini.</p>
+          </div>
+        </form>
+
+        <div class="preview-card">
+          <h3>Pratinjau pesan WhatsApp</h3>
+          <p class="sub">Pesan ini tersusun otomatis dari isian Anda. Periksa dulu sebelum dikirim.</p>
+          <div class="preview-box" id="previewBox" aria-live="polite"></div>
+          <div class="preview-actions">
+            <button class="btn btn-wa" type="button" id="sendWa">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 1 1 6.98 3.86zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.07-.1-.23-.16-.48-.28z"/></svg>
+              Kirim via WhatsApp
+            </button>
+            <button class="btn btn-ghost-light" type="button" id="copyMsg">Salin pesan</button>
+          </div>
+          <p class="form-status" id="formStatus" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="brand" style="margin:0">
+          <span class="brand-mark" aria-hidden="true">N</span>
+          <span class="brand-text"><strong>NARAWORKS</strong><span>by Nara M. · Jasa Digital</span></span>
+        </span>
+        <p>Penyedia jasa digital untuk website &amp; aplikasi sederhana, admin &amp; data, konten &amp; desain, dan template digital — rapi, praktis, dan mengikuti cara Anda bekerja.</p>
+      </div>
+      <div>
+        <h3>Jelajahi</h3>
+        <ul>
+          <li><a href="#layanan">Layanan</a></li>
+          <li><a href="#proyek">Showcase Aplikasi</a></li>
+          <li><a href="#cara-kerja">Cara Kerja</a></li>
+          <li><a href="#harga">Harga Awal</a></li>
+          <li><a href="#formulir">Formulir Kebutuhan</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Kontak</h3>
+        <ul>
+          <li><a href="https://wa.me/13658327991?text=Halo%20NARAWORKS%2C%20saya%20ingin%20diskusi%20kebutuhan%20jasa%20digital." target="_blank" rel="noopener">Chat WhatsApp</a></li>
+          <li><a href="mailto:naraworksbynara@gmail.com">naraworksbynara@gmail.com</a></li>
+          <li><a href="https://naraworks.my.id" target="_blank" rel="noopener">naraworks.my.id</a></li>
+          <li><span>Projects.co.id: <strong style="color:#fff">naraworks</strong></span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> NARAWORKS by Nara M.</span>
+      <span>Contoh proyek berlabel demo adalah gambaran format, bukan pekerjaan klien.</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/13658327991?text=Halo%20NARAWORKS%2C%20saya%20ingin%20diskusi%20kebutuhan%20jasa%20digital." target="_blank" rel="noopener" aria-label="Chat WhatsApp dengan NARAWORKS">
+  <svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 1 1 6.98 3.86zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.07-.1-.23-.16-.48-.28z"/></svg>
+  Chat Kami
+</a>
+
+<script>
+(function(){
+  "use strict";
+  var WA = "https://wa.me/13658327991";
+
+  /* Mobile menu */
+  var menuBtn = document.getElementById("menuBtn");
+  var nav = document.getElementById("navMain");
+  menuBtn.addEventListener("click", function(){
+    var open = nav.classList.toggle("open");
+    menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    menuBtn.setAttribute("aria-label", open ? "Tutup menu navigasi" : "Buka menu navigasi");
+  });
+  nav.addEventListener("click", function(e){
+    if(e.target.tagName === "A"){
+      nav.classList.remove("open");
+      menuBtn.setAttribute("aria-expanded","false");
+    }
+  });
+
+  /* Service tabs */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll(".svc-tab"));
+  function activateTab(tab, focus){
+    tabs.forEach(function(t){
+      var selected = t === tab;
+      t.setAttribute("aria-selected", selected ? "true" : "false");
+      t.tabIndex = selected ? 0 : -1;
+      document.getElementById(t.getAttribute("aria-controls")).hidden = !selected;
+    });
+    if(focus) tab.focus();
+  }
+  tabs.forEach(function(tab, i){
+    tab.addEventListener("click", function(){ activateTab(tab, false); });
+    tab.addEventListener("keydown", function(e){
+      var next = null;
+      if(e.key === "ArrowRight" || e.key === "ArrowDown") next = tabs[(i+1) % tabs.length];
+      if(e.key === "ArrowLeft" || e.key === "ArrowUp") next = tabs[(i-1+tabs.length) % tabs.length];
+      if(next){ e.preventDefault(); activateTab(next, true); }
+    });
+  });
+
+  /* Project filter */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll(".filter-btn"));
+  var projects = Array.prototype.slice.call(document.querySelectorAll(".proj"));
+  var filterCount = document.getElementById("filterCount");
+  var catNames = {all:"semua kategori", web:"Website & Aplikasi", admin:"Admin & Data", konten:"Konten & Desain", template:"Template"};
+  function setFilter(cat){
+    var shown = 0;
+    projects.forEach(function(p){
+      var show = cat === "all" || p.getAttribute("data-cat") === cat;
+      p.hidden = !show;
+      if(show) shown++;
+    });
+    filterBtns.forEach(function(b){
+      b.setAttribute("aria-pressed", b.getAttribute("data-filter") === cat ? "true" : "false");
+    });
+    filterCount.textContent = "Menampilkan " + shown + " contoh proyek" +
+      (cat === "all" ? "." : " kategori " + catNames[cat] + ".");
+  }
+  filterBtns.forEach(function(b){
+    b.addEventListener("click", function(){ setFilter(b.getAttribute("data-filter")); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll("[data-goto-filter]"), function(chip){
+    chip.addEventListener("click", function(){
+      setFilter(chip.getAttribute("data-goto-filter"));
+      document.getElementById("proyek").scrollIntoView({behavior:"smooth"});
+    });
+  });
+
+  /* Form -> WhatsApp */
+  var fields = {
+    nama: document.getElementById("nama"),
+    jenis: document.getElementById("jenis"),
+    target: document.getElementById("target"),
+    gambaran: document.getElementById("gambaran"),
+    deadline: document.getElementById("deadline"),
+    budget: document.getElementById("budget"),
+    referensi: document.getElementById("referensi")
+  };
+  var preview = document.getElementById("previewBox");
+  var status = document.getElementById("formStatus");
+
+  function val(el){ return (el.value || "").trim(); }
+  function buildMessage(){
+    var lines = ["Halo NARAWORKS, saya ingin diskusi kebutuhan jasa digital.", ""];
+    lines.push("Nama/brand: " + (val(fields.nama) || "—"));
+    lines.push("Jenis kebutuhan: " + (val(fields.jenis) || "—"));
+    if(val(fields.target)) lines.push("Target pengguna: " + val(fields.target));
+    lines.push("Gambaran pekerjaan: " + (val(fields.gambaran) || "—"));
+    if(val(fields.deadline)) lines.push("Deadline: " + val(fields.deadline));
+    if(val(fields.budget)) lines.push("Budget kisaran: " + val(fields.budget));
+    if(val(fields.referensi)) lines.push("Referensi: " + val(fields.referensi));
+    lines.push("", "Mohon info gambaran solusi dan estimasinya. Terima kasih.");
+    return lines.join("\n");
+  }
+  function refreshPreview(){ preview.textContent = buildMessage(); }
+  Object.keys(fields).forEach(function(k){
+    fields[k].addEventListener("input", function(){
+      refreshPreview();
+      var wrap = document.getElementById("f-" + k);
+      if(wrap && val(fields[k])) wrap.classList.remove("invalid");
+    });
+    fields[k].addEventListener("change", refreshPreview);
+  });
+  refreshPreview();
+
+  function validate(){
+    var firstBad = null;
+    [["nama",fields.nama],["jenis",fields.jenis],["gambaran",fields.gambaran]].forEach(function(pair){
+      var wrap = document.getElementById("f-" + pair[0]);
+      var bad = !val(pair[1]);
+      if(wrap) wrap.classList.toggle("invalid", bad);
+      if(bad && !firstBad) firstBad = pair[1];
+    });
+    return firstBad;
+  }
+  document.getElementById("sendWa").addEventListener("click", function(){
+    var bad = validate();
+    if(bad){
+      status.textContent = "Masih ada isian wajib yang kosong — mohon lengkapi yang ditandai merah.";
+      bad.focus();
+      bad.scrollIntoView({behavior:"smooth", block:"center"});
+      return;
+    }
+    status.textContent = "Membuka WhatsApp dengan pesan yang sudah tersusun…";
+    window.open(WA + "?text=" + encodeURIComponent(buildMessage()), "_blank", "noopener");
+  });
+  document.getElementById("copyMsg").addEventListener("click", function(){
+    var msg = buildMessage();
+    function done(){ status.textContent = "Pesan berhasil disalin. Tempel di WhatsApp atau email Anda."; }
+    function fail(){ status.textContent = "Gagal menyalin otomatis — silakan salin teks pratinjau secara manual."; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(msg).then(done, fail);
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = msg; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy") ? done() : fail(); } catch(e){ fail(); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* Service CTA prefill */
+  Array.prototype.forEach.call(document.querySelectorAll("[data-need]"), function(btn){
+    btn.addEventListener("click", function(){
+      fields.jenis.value = btn.getAttribute("data-need");
+      refreshPreview();
+      document.getElementById("formulir").scrollIntoView({behavior:"smooth"});
+      setTimeout(function(){ fields.nama.focus({preventScroll:true}); }, 650);
+    });
+  });
+
+  document.getElementById("year").textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
